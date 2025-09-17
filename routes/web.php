@@ -5,8 +5,7 @@ use App\Models\User;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    $user = User::all();
-    return $user;
+    return "No Content";
 });
 
 Route::get('users/export', [UserController::class, 'export']);
